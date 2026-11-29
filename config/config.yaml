@@ -1,0 +1,31 @@
+project:
+  name: indian-credit-risk-decision-engine
+  currency: INR
+  timezone: Asia/Kolkata
+
+paths:
+  train_csv: data/raw/train.csv
+  test_csv: data/raw/test.csv
+  dictionary_csv: data/raw/data_dictionary.csv
+  processed_dir: data/processed
+  quarantine_dir: data/quarantine
+  database: data/processed/credit_risk.db
+  reports_dir: reports
+  models_dir: models
+
+reproducibility:
+  random_seed: 42
+  python_minimum: "3.10"
+
+# Keep decision thresholds unset until the data audit, validation strategy,
+# and business assumptions are documented. Never treat placeholders as policy.
+thresholds:
+  max_ltv_pct: null
+  target_bad_rate_pct: null
+  minimum_dealer_volume: null
+  probability_cutoff: null
+
+validation:
+  strategy: out_of_time
+  target_column: loan_default
+  loan_id_column: uniqueid
