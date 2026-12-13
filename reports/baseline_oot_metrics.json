@@ -1,0 +1,10 @@
+{
+  "model": "Logistic Regression",
+  "validation_rows": 98364,
+  "threshold": 0.5,
+  "roc_auc": 0.6492287823340077,
+  "pr_auc": 0.3493293069537485,
+  "precision": 0.35630337980874516,
+  "recall": 0.42204928664072633,
+  "f1_score": 0.38639962001266626
+}
