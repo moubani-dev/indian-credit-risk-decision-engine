@@ -1,0 +1,259 @@
+{
+    "logistic_regression": {
+        "top_positive_coefficients": [
+            {
+                "feature": "categorical__Employee_code_ID_610",
+                "coefficient": 0.7276698634849751
+            },
+            {
+                "feature": "categorical__branch_id_74",
+                "coefficient": 0.5561456007352259
+            },
+            {
+                "feature": "numeric__ltv",
+                "coefficient": 0.5272494059658185
+            },
+            {
+                "feature": "categorical__Employee_code_ID_1070",
+                "coefficient": 0.49281134198407534
+            },
+            {
+                "feature": "categorical__Employee_code_ID_2920",
+                "coefficient": 0.4748823906631052
+            },
+            {
+                "feature": "categorical__PERFORM_CNS.SCORE.DESCRIPTION_M-Very High Risk",
+                "coefficient": 0.47043938455443723
+            },
+            {
+                "feature": "categorical__Employee_code_ID_780",
+                "coefficient": 0.4637734683059095
+            },
+            {
+                "feature": "categorical__supplier_id_15097",
+                "coefficient": 0.4447155959610413
+            },
+            {
+                "feature": "categorical__Employee_code_ID_2749",
+                "coefficient": 0.43686913599094634
+            },
+            {
+                "feature": "categorical__supplier_id_21308",
+                "coefficient": 0.43337550699769145
+            },
+            {
+                "feature": "categorical__supplier_id_22994",
+                "coefficient": 0.42410829574753733
+            },
+            {
+                "feature": "categorical__branch_id_10",
+                "coefficient": 0.41248623058969064
+            },
+            {
+                "feature": "categorical__Employee_code_ID_2546",
+                "coefficient": 0.41147685544697354
+            },
+            {
+                "feature": "categorical__supplier_id_22882",
+                "coefficient": 0.4028710135874978
+            },
+            {
+                "feature": "categorical__supplier_id_22866",
+                "coefficient": 0.4024422889157904
+            },
+            {
+                "feature": "categorical__supplier_id_23150",
+                "coefficient": 0.4021212938781493
+            },
+            {
+                "feature": "categorical__branch_id_78",
+                "coefficient": 0.40040196286737983
+            },
+            {
+                "feature": "categorical__Employee_code_ID_97",
+                "coefficient": 0.39498534535188634
+            },
+            {
+                "feature": "categorical__Employee_code_ID_3",
+                "coefficient": 0.38937747877161333
+            },
+            {
+                "feature": "categorical__Current_pincode_ID_2943",
+                "coefficient": 0.38032163830352256
+            }
+        ],
+        "top_negative_coefficients": [
+            {
+                "feature": "categorical__Current_pincode_ID_2578",
+                "coefficient": -0.4753926504521637
+            },
+            {
+                "feature": "categorical__branch_id_152",
+                "coefficient": -0.46903688048394554
+            },
+            {
+                "feature": "categorical__supplier_id_15897",
+                "coefficient": -0.4094326480724423
+            },
+            {
+                "feature": "categorical__Current_pincode_ID_6971",
+                "coefficient": -0.37267515977370996
+            },
+            {
+                "feature": "categorical__Employee_code_ID_261",
+                "coefficient": -0.3678266571350335
+            },
+            {
+                "feature": "categorical__PERFORM_CNS.SCORE.DESCRIPTION_B-Very Low Risk",
+                "coefficient": -0.366029444124353
+            },
+            {
+                "feature": "categorical__branch_id_17",
+                "coefficient": -0.3641555754658832
+            },
+            {
+                "feature": "categorical__branch_id_19",
+                "coefficient": -0.3564685000770969
+            },
+            {
+                "feature": "categorical__Employee_code_ID_647",
+                "coefficient": -0.34289720063135165
+            },
+            {
+                "feature": "categorical__Employee_code_ID_140",
+                "coefficient": -0.3411137413595933
+            },
+            {
+                "feature": "categorical__branch_id_1",
+                "coefficient": -0.3292955782394555
+            },
+            {
+                "feature": "categorical__supplier_id_22350",
+                "coefficient": -0.3255964600593248
+            },
+            {
+                "feature": "categorical__branch_id_121",
+                "coefficient": -0.32247423009599874
+            },
+            {
+                "feature": "categorical__Employee_code_ID_2808",
+                "coefficient": -0.31913863168347023
+            },
+            {
+                "feature": "categorical__supplier_id_18651",
+                "coefficient": -0.3033424200681992
+            },
+            {
+                "feature": "categorical__branch_id_2",
+                "coefficient": -0.3020518510745574
+            },
+            {
+                "feature": "categorical__Current_pincode_ID_1854",
+                "coefficient": -0.2987177877703675
+            },
+            {
+                "feature": "categorical__supplier_id_16120",
+                "coefficient": -0.2968229464969431
+            },
+            {
+                "feature": "categorical__Employee_code_ID_2357",
+                "coefficient": -0.2908118918190489
+            },
+            {
+                "feature": "categorical__supplier_id_14189",
+                "coefficient": -0.28721675735787644
+            }
+        ]
+    },
+    "random_forest": {
+        "top_features": [
+            {
+                "feature": "numeric__ltv",
+                "importance": 0.08493825691142552
+            },
+            {
+                "feature": "numeric__disbursed_amount",
+                "importance": 0.08485591596666486
+            },
+            {
+                "feature": "numeric__PERFORM_CNS.SCORE",
+                "importance": 0.08254950717152361
+            },
+            {
+                "feature": "numeric__PRI.SANCTIONED.AMOUNT",
+                "importance": 0.03644656474832832
+            },
+            {
+                "feature": "numeric__PRI.DISBURSED.AMOUNT",
+                "importance": 0.034975170271074676
+            },
+            {
+                "feature": "numeric__PRI.OVERDUE.ACCTS",
+                "importance": 0.03251070132525495
+            },
+            {
+                "feature": "categorical__State_ID_13",
+                "importance": 0.027780407011489483
+            },
+            {
+                "feature": "numeric__CREDIT.HISTORY.LENGTH_months",
+                "importance": 0.026028300610940226
+            },
+            {
+                "feature": "numeric__PRI.CURRENT.BALANCE",
+                "importance": 0.024089604151966475
+            },
+            {
+                "feature": "numeric__PRI.NO.OF.ACCTS",
+                "importance": 0.021358214903376284
+            },
+            {
+                "feature": "numeric__VoterID_flag",
+                "importance": 0.021216028141233655
+            },
+            {
+                "feature": "numeric__AVERAGE.ACCT.AGE_months",
+                "importance": 0.020312172057092376
+            },
+            {
+                "feature": "categorical__PERFORM_CNS.SCORE.DESCRIPTION_B-Very Low Risk",
+                "importance": 0.01767711819079891
+            },
+            {
+                "feature": "numeric__DELINQUENT.ACCTS.IN.LAST.SIX.MONTHS",
+                "importance": 0.016533701345211774
+            },
+            {
+                "feature": "numeric__NO.OF_INQUIRIES",
+                "importance": 0.01644706165937603
+            },
+            {
+                "feature": "numeric__customer_age_years",
+                "importance": 0.016189726323242722
+            },
+            {
+                "feature": "numeric__PRI.ACTIVE.ACCTS",
+                "importance": 0.015756844927310745
+            },
+            {
+                "feature": "numeric__asset_cost",
+                "importance": 0.015075998028602301
+            },
+            {
+                "feature": "categorical__PERFORM_CNS.SCORE.DESCRIPTION_No Bureau History Available",
+                "importance": 0.014547070827980972
+            },
+            {
+                "feature": "categorical__supplier_id_22994",
+                "importance": 0.014156344562745718
+            }
+        ]
+    },
+    "interpretation_notes": [
+        "Positive logistic coefficients increase predicted default log-odds.",
+        "Negative logistic coefficients decrease predicted default log-odds.",
+        "Logistic coefficients are conditional model associations, not causal effects.",
+        "Random Forest impurity importance measures model split contribution, not causality.",
+        "One-hot encoded and standardized numeric coefficients should not be compared as identical effect sizes."
+    ]
+}
