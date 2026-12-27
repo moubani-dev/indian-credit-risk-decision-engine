@@ -1,0 +1,55 @@
+{
+  "train": {
+    "input_rows": 233154,
+    "valid_rows": 233154,
+    "quarantined_rows": 0,
+    "rule_failures": {
+      "missing_loan_id": 0,
+      "duplicate_loan_id": 0,
+      "missing_required_values": 0,
+      "invalid_ltv": 0,
+      "invalid_asset_cost": 0,
+      "disbursed_exceeds_asset_cost": 0,
+      "invalid_bureau_score": 0,
+      "invalid_target": 0,
+      "invalid_binary_flags": 0,
+      "negative_amounts": 0,
+      "negative_account_counts": 0,
+      "active_accounts_exceed_total": 0,
+      "overdue_accounts_exceed_total": 0,
+      "invalid_disbursal_date": 0,
+      "invalid_birth_date": 0
+    }
+  },
+  "test": {
+    "input_rows": 112392,
+    "valid_rows": 112391,
+    "quarantined_rows": 1,
+    "rule_failures": {
+      "missing_loan_id": 0,
+      "duplicate_loan_id": 0,
+      "missing_required_values": 0,
+      "invalid_ltv": 0,
+      "invalid_asset_cost": 0,
+      "disbursed_exceeds_asset_cost": 0,
+      "invalid_bureau_score": 0,
+      "invalid_target": 0,
+      "invalid_binary_flags": 0,
+      "negative_amounts": 1,
+      "negative_account_counts": 0,
+      "active_accounts_exceed_total": 0,
+      "overdue_accounts_exceed_total": 0,
+      "invalid_disbursal_date": 0,
+      "invalid_birth_date": 0
+    }
+  },
+  "dictionary_rows": 41,
+  "dictionary_columns": [
+    "unnamed_0",
+    "variable_name",
+    "description",
+    "unnamed_2"
+  ],
+  "column_profile": "reports/data_quality_profile.csv",
+  "quarantine_directory": "data/quarantine"
+}
